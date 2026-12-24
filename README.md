@@ -8,4 +8,4 @@ Extracting and visualizing business processes
 
 ## Credits
 
-Built with [Nathan Boyle, Steven Duong, Harb Youseff, Kevin Huynh, Adil Hasan, and Ariha Kothari]. Sponsored by Fellows Consulting Group, LLC.
+Built with [Nathan, Steven, Harb, Kevin, Adil, and Ariha]. Sponsored by Fellows Consulting Group, LLC.
